@@ -6,7 +6,6 @@ Public, git-backed Nab flow definitions for coding workflows.
 
 - `flows/<flow-slug>/flow.md`
 - `flows/<flow-slug>/NN-<stage-slug>.md`
-- `schemas/*.json`
 - `scripts/validate.mjs`
 
 ## Refs
