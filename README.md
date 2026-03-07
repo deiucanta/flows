@@ -20,5 +20,11 @@ Use refs in Nab as:
 ## Validate
 
 ```bash
+nab flows validate .
+```
+
+Fallback (without Nab CLI installed):
+
+```bash
 node scripts/validate.mjs
 ```
