@@ -1,8 +1,5 @@
 {
   "name": "@deiucanta/flows",
   "private": true,
-  "type": "module",
-  "scripts": {
-    "validate": "node scripts/validate.mjs"
-  }
+  "type": "module"
 }

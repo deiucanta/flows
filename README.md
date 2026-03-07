@@ -6,7 +6,6 @@ Public, git-backed Nab flow definitions for coding workflows.
 
 - `flows/<flow-slug>/flow.md`
 - `flows/<flow-slug>/NN-<stage-slug>.md`
-- `scripts/validate.mjs`
 
 ## Refs
 
@@ -20,10 +19,4 @@ Use refs in Nab as:
 
 ```bash
 nab flows validate .
-```
-
-Fallback (without Nab CLI installed):
-
-```bash
-node scripts/validate.mjs
 ```
