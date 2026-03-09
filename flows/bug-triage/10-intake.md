@@ -1,6 +1,6 @@
 ---
 name: Intake
-agentType: claude-code
+agentType: codex
 askHumanEnabled: true
 askHumanPrompt: Ask for repro details, logs, environment, and expected behavior if missing.
 proposeEnabled: true

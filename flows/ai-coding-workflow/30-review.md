@@ -1,6 +1,6 @@
 ---
 name: Review
-agentType: claude-code
+agentType: codex
 askHumanEnabled: false
 askHumanPrompt:
 proposeEnabled: true

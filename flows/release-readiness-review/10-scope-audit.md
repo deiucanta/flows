@@ -1,6 +1,6 @@
 ---
 name: Scope Audit
-agentType: claude-code
+agentType: codex
 askHumanEnabled: true
 askHumanPrompt: Ask for release scope, known exceptions, and out-of-scope items when unclear.
 proposeEnabled: true

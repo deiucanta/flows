@@ -1,6 +1,6 @@
 ---
 name: Analyze
-agentType: claude-code
+agentType: codex
 askHumanEnabled: true
 askHumanPrompt: Ask for missing requirements, constraints, or acceptance criteria before coding.
 proposeEnabled: true

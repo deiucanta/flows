@@ -1,6 +1,6 @@
 ---
 name: Fix Plan
-agentType: claude-code
+agentType: codex
 askHumanEnabled: true
 askHumanPrompt: Confirm risk tolerance and rollout constraints before finalizing fix strategy.
 proposeEnabled: true

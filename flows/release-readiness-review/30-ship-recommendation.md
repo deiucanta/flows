@@ -1,6 +1,6 @@
 ---
 name: Ship Recommendation
-agentType: claude-code
+agentType: codex
 askHumanEnabled: true
 askHumanPrompt: Confirm business urgency and acceptable residual risk before final ship/no-ship decision.
 proposeEnabled: true
