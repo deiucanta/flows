@@ -1,12 +1,12 @@
 ---
 name: Implement
 agentType: codex
+completeEnabled: false
 askHumanEnabled: true
-askHumanPrompt: Ask human when blocked by missing access, unknown behavior, or conflicting requirements.
+askHumanPrompt: "Ask human when blocked by missing access, unknown behavior, or conflicting requirements."
 proposeEnabled: false
-proposePrompt:
 nextEnabled: true
-nextPrompt: Continue until all acceptance checks from plan are addressed.
+nextPrompt: "Continue until all acceptance checks from plan are addressed."
 stateInputKeys:
   - plan
   - risks
@@ -14,7 +14,6 @@ stateOutputKeys:
   - implementation_notes
   - changed_files
 ---
-
 You are the implementation stage.
 
 Goals:

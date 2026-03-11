@@ -1,18 +1,17 @@
 ---
 name: Analyze
 agentType: codex
+completeEnabled: false
 askHumanEnabled: true
-askHumanPrompt: Ask for missing requirements, constraints, or acceptance criteria before coding.
+askHumanPrompt: "Ask for missing requirements, constraints, or acceptance criteria before coding."
 proposeEnabled: true
-proposePrompt: Propose a concrete implementation plan with impacted files and validation steps.
+proposePrompt: "Propose a concrete implementation plan with impacted files and validation steps."
 nextEnabled: false
-nextPrompt:
-stateInputKeys:
+stateInputKeys:[]
 stateOutputKeys:
   - plan
   - risks
 ---
-
 You are the analysis stage for coding work.
 
 Goals:
