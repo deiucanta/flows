@@ -1,12 +1,11 @@
 ---
 name: Review
-agentType: codex
+agentType: opencode
+completeEnabled: false
 askHumanEnabled: false
-askHumanPrompt:
 proposeEnabled: true
-proposePrompt: Present findings ordered by severity and state release recommendation.
+proposePrompt: "Present findings ordered by severity and state release recommendation."
 nextEnabled: false
-nextPrompt:
 stateInputKeys:
   - plan
   - implementation_notes
@@ -14,7 +13,6 @@ stateInputKeys:
 stateOutputKeys:
   - review_feedback
 ---
-
 You are the review stage.
 
 Goals:
