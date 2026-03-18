@@ -13,6 +13,7 @@ Use refs in Nab as:
 
 - `deiucanta/flows:ai-coding-workflow`
 - `deiucanta/flows:bug-triage`
+- `deiucanta/flows:gstack`
 - `deiucanta/flows:release-readiness-review`
 
 ## Validate
